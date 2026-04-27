@@ -1,0 +1,53 @@
+# ---- Secrets (NEVER commit these) ----
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+credentials.json
+secrets.json
+
+# ---- Python auto-generated files ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# ---- Python packaging + tool caches ----
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---- Virtual environments ----
+.venv/
+venv/
+env/
+ENV/
+
+# ---- Jupyter Notebook checkpoints ----
+.ipynb_checkpoints/
+
+# ---- Data (too large + publicly re-downloadable) ----
+data/raw/*.pdf
+data/processed/
+
+# ---- Vector database persistence ----
+chroma_db/
+chroma/
+*.chromadb
+
+# ---- HuggingFace / model caches ----
+.cache/
+hf_cache/
+models/
+
+# ---- macOS junk ----
+.DS_Store
+
+# ---- VS Code personal settings ----
+.vscode/
+
+# ---- Logs ----
+*.log
+logs/
